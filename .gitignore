@@ -1,0 +1,12 @@
+# 忽略所有数据集和标注
+data/
+data_v2_adaptive/
+
+# 忽略模型权重文件
+weights/
+*.pth
+
+# 忽略 Python 缓存和系统隐藏文件
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
